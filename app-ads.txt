@@ -1,0 +1,3 @@
+# Oyun Kutum (Yalman Games) app-ads.txt
+# Faz C'de Google AdMob Publisher ID aktif edildiğinde aşağıdaki satırın başındaki # işaretini kaldırıp gerçek pub ID'yi girin:
+# google.com, pub-0000000000000000, DIRECT, f08c47fec0942fa0
